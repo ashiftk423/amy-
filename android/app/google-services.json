@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "289873731385",
+    "project_id": "amy-ai-assistant-d5ed0",
+    "storage_bucket": "amy-ai-assistant-d5ed0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:289873731385:android:cac83862b82faac126d2e8",
+        "android_client_info": {
+          "package_name": "com.example.amy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAH6jEUOKuo3cQ3Bz0e2gG1Wr-xVgcxAIY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
